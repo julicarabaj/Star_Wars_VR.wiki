@@ -1,1 +1,1 @@
-La idea del juego inicialmente es un primer escenario que dure 60 segundo aproximadamente en el cual tenes un mínimo entrenamiento para usar el lightsable contra clones o la bolita el cual vaya subiendo de nivel de a poco. Por ejemplo al principio solo un clon que dispare lasers cada 5 segundos, después dos clones, después cada menos segundos en mayor cantidad. Luego aparecería un mensaje que diga estás listo para luchar con enemigos y te enfrentas a los clones y a un Darth Vader. 
+Una realidad virtual de Star Wars en la que sos un Jedi.
