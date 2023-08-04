@@ -1,2 +1,3 @@
-* El momento cuando prendes el light sable
-* Cuando le pegas al primer laser
+* El momento cuando prendes el lightsaber
+* Cuando empezas a entrenar
+* Muerte de Darth Vader
